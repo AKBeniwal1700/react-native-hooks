@@ -1,0 +1,48 @@
+{
+  "name": "@akbeniwal/react-native-hooks",
+  "version": "1.0.4",
+  "description": "A high-performance collection of React Native hooks optimized for performance, memory safety and developer experience.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react-native",
+    "hooks",
+    "react-hooks",
+    "useappstate",
+    "usekeyboard",
+    "networkstatus",
+    "usedebounce",
+    "netinfo",
+    "usecountdown",
+    "react-native-hooks"
+  ],
+  "author": "Abhishek Beniwal",
+  "license": "MIT",
+  "homepage": "https://github.com/AKBeniwal1700/react-native-hooks#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKBeniwal1700/react-native-hooks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AKBeniwal1700/react-native-hooks/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.72.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.16",
+    "react": "^19.2.7",
+    "react-native": "^0.85.3",
+    "typescript": "^6.0.3"
+  }
+}
